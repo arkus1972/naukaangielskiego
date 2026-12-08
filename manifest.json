@@ -1,0 +1,16 @@
+{
+  "name": "Słowo w słowo",
+  "short_name": "Słowo",
+  "description": "Angielski B1: 30 słów w 30 minut",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1c3bb0",
+  "theme_color": "#1c3bb0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
